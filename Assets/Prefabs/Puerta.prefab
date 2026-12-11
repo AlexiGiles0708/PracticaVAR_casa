@@ -221,8 +221,8 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
   audioSource: {fileID: 3691508506673778270}
-  openSound: {fileID: 8300000, guid: 858504c2f607af04fb84a053c4fd7735, type: 3}
-  closeSound: {fileID: 8300000, guid: e3f21c9ee15c0fa4fbe572a6c9fbb00b, type: 3}
+  openSound: {fileID: 0}
+  closeSound: {fileID: 0}
 --- !u!82 &3691508506673778270
 AudioSource:
   m_ObjectHideFlags: 0
